@@ -1,0 +1,18 @@
+#judul-utama {
+  color: #db2020;
+  text-align: center;
+}
+
+.deskripsi {
+  font-size: 16px;
+}
+
+.note {
+  color: blueviolet;
+  font-size: 14px;
+}
+
+#sub-judul {
+  color: green;
+  text-align: left;
+}
